@@ -119,10 +119,10 @@ export default function Contact() {
                   <div className="flex-1 min-w-0">
                     <h3 className="font-semibold text-white mb-1">Email</h3>
                     <a 
-                      href="mailto:ziadahmedabc1@gmail.com" 
+                      href="mailto:engrziadahmed@gmail.com" 
                       className="text-gray-400 hover:text-blue-400 transition-colors break-all"
                     >
-                      ziadahmedabc1@gmail.com
+                      engrziadahmed@gmail.com
                     </a>
                   </div>
                 </div>

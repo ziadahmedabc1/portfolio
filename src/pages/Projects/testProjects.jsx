@@ -41,7 +41,7 @@ const projects = [
   },
   {
     title: "Line Following Robot",
-    description: "High-speed sensor-based autonomous line follower.",
+    description: "High-speed sensor-based autonomous line follower on a custom PCB.",
     src: "/images/projects/Line Follower.png",
     link: "",
     color: "#e74c3c",
@@ -50,7 +50,7 @@ const projects = [
   },
   {
     title: "ESP32-Based Drone",
-    description: "Wireless drone with embedded communication and motor control integration.",
+    description: "Wireless drone with embedded communication and motor control integration, using ESP32 and custom built ESC on PCB.",
     src: "/images/projects/Drone.png",
     link: "",
     color: "#3498db",
@@ -68,7 +68,7 @@ const projects = [
   },
   {
     title: "Power Electronics & Automation Projects",
-    description: "Pure Sine Wave Inverter, Buck Converter, and other power conversion systems.",
+    description: "Pure Sine Wave Inverter, Buck Converter, and other power conversion systems on a custom PCB board.",
     src: "/images/projects/Inverter.png",
     link: "",
     color: "#f1c40f",
@@ -77,7 +77,7 @@ const projects = [
   },
   {
     title: "PCB & Hardware Development",
-    description: "PIC18F Development Board, Component Tester, Audio Amplifier, Emergency Light.",
+    description: "Custom PIC18F Development Board PCB, Component Tester, Audio Amplifier, Emergency Light.",
     src: "/images/projects/PIC18F Custom Board Home Automation.png",
     link: "",
     color: "#8e44ad",

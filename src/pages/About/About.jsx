@@ -45,7 +45,7 @@ export default function About() {
                 </div>
                 <div>
                   <div className="text-sm text-gray-300">Email</div>
-                  <a href="mailto:ziadahmedabc1@gmail.com" className="text-white">ziadahmedabc1@gmail.com</a>
+                  <a href="mailto:engrziadahmed@gmail.com" className="text-white">engrziadahmed@gmail.com</a>
                 </div>
               </div>
 
